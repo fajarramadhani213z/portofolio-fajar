@@ -1,0 +1,1 @@
+Foto proyek diatur melalui image pada config.js. Gunakan URL langsung gambar https://... . File project1.png dipertahankan sebagai foto proyek pertama. Baca README.md.
