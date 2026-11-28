@@ -7,6 +7,31 @@
     <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
     <link rel="stylesheet" href="style.css">
     <link rel="stylesheet" href="space-themes.css">
+    <style>
+        /* Styling tambahan khusus untuk slot foto prestasi */
+        .achievement-photo-container {
+            background: rgba(255, 255, 255, 0.05);
+            border: 1px dashed rgba(255, 255, 255, 0.3);
+            border-radius: 12px;
+            padding: 20px;
+            text-align: center;
+            margin-top: 30px;
+            backdrop-filter: blur(10px);
+        }
+        .achievement-photo-container img {
+            max-width: 100%;
+            height: auto;
+            border-radius: 8px;
+            display: block;
+            margin: 0 auto;
+        }
+        .photo-placeholder-text {
+            color: #94a3b8;
+            font-style: italic;
+            padding: 40px 0;
+            margin: 0;
+        }
+    </style>
 </head>
 <body data-theme="bumi">
     <!-- Navbar / Header -->
@@ -28,22 +53,18 @@
     <main class="container">
         <section class="page-header">
             <h1 data-i18n="achievements-title">Prestasi & Penghargaan</h1>
-            <p data-i18n="achievements-subtitle">Dokumentasi dan sertifikat prestasi yang telah diraih.</p>
+            <p data-i18n="achievements-subtitle">Dokumentasi dan pencapaian yang pernah diraih.</p>
         </section>
 
-        <!-- Daftar Prestasi dengan Tempat Foto -->
+        <!-- Bagian Grid Prestasi -->
         <section class="achievements-grid">
-            <div class="achievement-card">
-                <!-- Tempat Foto Prestasi -->
-                <div class="achievement-img-wrapper">
-                    <!-- Ubah 'assets/project1.png' dengan lokasi file foto/sertifikat kamu nanti -->
-                    <img src="assets/project1.png" alt="Foto Prestasi" class="achievement-photo">
-                </div>
-                <div class="achievement-info">
-                    <span class="achievement-year">2026</span>
-                    <h3>Nama Prestasi / Lomba</h3>
-                    <p>Deskripsi singkat mengenai pencapaian, juara berapa, atau keterangan lomba yang diikuti.</p>
-                </div>
+            <!-- Tempat Foto Prestasi (Kamu bisa isi/ganti gambarnya nanti) -->
+            <div class="achievement-photo-container">
+                <!-- Ubah src="assets/foto-prestasi.jpg" dengan path foto aslimu nanti -->
+                <!-- <img src="assets/foto-prestasi.jpg" alt="Foto Prestasi Fajar"> -->
+                
+                <!-- Teks ini akan muncul jika foto belum diisi (bisa dihapus jika sudah pakai tag <img> di atas) -->
+                <p class="photo-placeholder-text">📷 [ Tempat Foto / Sertifikat Prestasi - Ganti bagian ini dengan fotomu ]</p>
             </div>
         </section>
     </main>
