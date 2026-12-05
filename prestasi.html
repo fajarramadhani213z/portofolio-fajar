@@ -8,6 +8,13 @@
     <link rel="stylesheet" href="style.css">
     <link rel="stylesheet" href="space-themes.css">
     <style>
+        /* Tata letak grid untuk 3 slot foto sertifikat */
+        .achievements-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 24px;
+            margin-top: 30px;
+        }
         /* Styling tambahan khusus untuk slot foto prestasi */
         .achievement-photo-container {
             background: rgba(255, 255, 255, 0.05);
@@ -15,21 +22,29 @@
             border-radius: 12px;
             padding: 20px;
             text-align: center;
-            margin-top: 30px;
             backdrop-filter: blur(10px);
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
         }
         .achievement-photo-container img {
             max-width: 100%;
             height: auto;
             border-radius: 8px;
             display: block;
-            margin: 0 auto;
+            margin: 0 auto 12px auto;
         }
         .photo-placeholder-text {
             color: #94a3b8;
             font-style: italic;
-            padding: 40px 0;
+            padding: 40px 10px;
             margin: 0;
+        }
+        .certificate-caption {
+            font-size: 0.95rem;
+            font-weight: 600;
+            margin-top: 8px;
         }
     </style>
 </head>
@@ -56,15 +71,33 @@
             <p data-i18n="achievements-subtitle">Dokumentasi dan pencapaian yang pernah diraih.</p>
         </section>
 
-        <!-- Bagian Grid Prestasi -->
+        <!-- Bagian Grid Prestasi (3 Slot Sertifikat) -->
         <section class="achievements-grid">
-            <!-- Tempat Foto Prestasi (Kamu bisa isi/ganti gambarnya nanti) -->
+            <!-- Slot Sertifikat 1 -->
             <div class="achievement-photo-container">
-                <!-- Ubah src="assets/foto-prestasi.jpg" dengan path foto aslimu nanti -->
-                 <img src="https://github.com/fajarramadhani213z/portofolio-fajar/blob/main/assets/sertifikat-3.jpg?raw=true" alt="Foto Prestasi Fajar">
+                <!-- Ubah src dengan path foto sertifikat 1 nanti -->
+                <!-- <img src="assets/sertifikat-1.jpg" alt="Sertifikat Prestasi 1"> -->
                 
-                <!-- Teks ini akan muncul jika foto belum diisi (bisa dihapus jika sudah pakai tag <img> di atas) -->
-                <p class="photo-placeholder-text">📷 [ Tempat Foto / Sertifikat Prestasi - Ganti bagian ini dengan fotomu ]</p>
+                <p class="photo-placeholder-text">📷 [ Tempat Foto Sertifikat 1 - Ganti bagian ini dengan fotomu ]</p>
+                <span class="certificate-caption">Judul Sertifikat 1</span>
+            </div>
+
+            <!-- Slot Sertifikat 2 -->
+            <div class="achievement-photo-container">
+                <!-- Ubah src dengan path foto sertifikat 2 nanti -->
+                <!-- <img src="assets/sertifikat-2.jpg" alt="Sertifikat Prestasi 2"> -->
+                
+                <p class="photo-placeholder-text">📷 [ Tempat Foto Sertifikat 2 - Ganti bagian ini dengan fotomu ]</p>
+                <span class="certificate-caption">Judul Sertifikat 2</span>
+            </div>
+
+            <!-- Slot Sertifikat 3 -->
+            <div class="achievement-photo-container">
+                <!-- Ubah src dengan path foto sertifikat 3 nanti -->
+                <!-- <img src="assets/sertifikat-3.jpg" alt="Sertifikat Prestasi 3"> -->
+                
+                <p class="photo-placeholder-text">📷 [ Tempat Foto Sertifikat 3 - Ganti bagian ini dengan fotomu ]</p>
+                <span class="certificate-caption">Judul Sertifikat 3</span>
             </div>
         </section>
     </main>
