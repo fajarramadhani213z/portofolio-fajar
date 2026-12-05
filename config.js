@@ -38,7 +38,7 @@ window.PORTFOLIO = {
     },
     "2": {
       "title": "Proyek 02",
-      "description": "assets/project2.png",
+      "description": "Pemrograman Terstruktur",
       "image": "portofolio-fajar_config.js at main · fajarramadhani213z_portofolio-fajar.html",
       "tech": "",
       "url": ""
