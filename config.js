@@ -38,7 +38,7 @@ window.PORTFOLIO = {
     },
     "2": {
       "title": "Proyek 02",
-      "description": "Dokumentasi proyek akan ditambahkan.",
+      "description": "assets/project2.png",
       "image": "https://files.catbox.moe/2imbae.jpg",
       "tech": "",
       "url": ""
