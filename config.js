@@ -39,7 +39,7 @@ window.PORTFOLIO = {
     "2": {
       "title": "Proyek 02",
       "description": "assets/project2.png",
-      "image": "https://files.catbox.moe/2imbae.jpg",
+      "image": "assets/project2.png",
       "tech": "",
       "url": ""
     },
